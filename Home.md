@@ -1,0 +1,3 @@
+Welcome to the BubbleAnalytics wiki!
+
+This project is being created because of the need of a better data entry system. In many applications, a lot of data can be generated, and if this data is gathered on paper, it is a large annoyance to sort through it and get statistical information from it. This project aims to help alleviate that issue by utilizing bubble fill in sheets to easily enter the data into a statistical system. Using just a camera, the user will be able to take a picture of a data sheet and have the information quickly pulled off of it and into a state where it can be easily analyzed.
