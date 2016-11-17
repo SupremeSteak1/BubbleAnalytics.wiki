@@ -36,5 +36,32 @@ The first two lines of code consist of opening an file and then using it to crea
 
 This entire class will likely be deprecated later, but for now it functions as the hub for testing code.
 
+## MainWindowManage.py
+
+This class is the base of the entire GUI system. It contains many of the base setup for any and all smaller windows which will be used. It controls the screen where the user spends the most of his/her time and has many different features. Lets start with the __init__ method:
+
+    Frame.__init__(self,parent,background="white")
+    self.parent = parent
+    self.initUI()
+
+This code is (obviously) the first code run when the object is created, very near the start of the program. What it accomplishes is creating the tkinter Frame and calls the initUI method which we will look at next:
+
+    self.parent.title("Main Menu")
+    self.pack(fill=BOTH, expand=True)
+    self.var = BooleanVar()
+
+This code is where the majority of the GUI framework is initialized. It is here that the title is set, that we pack the frame, and that we initialize a boolean variable. The last section of note is the element adding section. We will look at a single instance of this framework as they are all very similar:
+
+    R1 def addCheckbox(self,text,xc,yc,toggled,function):
+    R2    cb = Checkbox(self,text,function)
+    R3    if toggled:
+    R4        cb.get().select()
+    R5    cb.get().place(x=xc,y=yc)
+    R6    return cb
+
+All the adding methods take similar forms (most are nearly identical). The method name always takes the form of add[type]. This makes them easy to identify and use. They always accept an x and y coordinate along with various other options, most notably, text and function references. Within the method there is code which creates an instance of the respective GUI element. This is seen in line R2. In this checkbox example, there is an option to have it start selected. This is the job of the if statement on lines R3 and R4. Line R5 places the element onto the window at the given x,y coordinates. Lastly, the created object is returned for future reference and editing.
+
+There exists a method for each different element that has been implemented so far. The code for each element will be covered later on this page.
+
 ## Other classes and files
 More classes and files will be added in the future.
