@@ -36,7 +36,7 @@ The first two lines of code consist of opening an file and then using it to crea
 
 This entire class will likely be deprecated later, but for now it functions as the hub for testing code.
 
-## MainWindowManage.py
+## MainWindowManager.py
 
 This class is the base of the entire GUI system. It contains many of the base setup for any and all smaller windows which will be used. It controls the screen where the user spends the most of his/her time and has many different features. Lets start with the __init__ method:
 
